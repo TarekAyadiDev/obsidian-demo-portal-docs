@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "4f0b637a67e5ed3f",
+    "type": "split",
+    "children": [
+      {
+        "id": "560bce02f484a5c1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b806a4aaad0a7b9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f2b88dd0886e68ae",
+    "type": "split",
+    "children": [
+      {
+        "id": "8563c55a75b24191",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84c5675175014f0c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "545bf323744e59ff",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "305684144aaacfa6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d279aae3eaa41c41",
+    "type": "split",
+    "children": [
+      {
+        "id": "3a409141731b2ac9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cced350ea47b3a23",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "81d38249dfa454a4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "3c953faf35606df2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f36dce2120713e32",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "df1686ecc2b92447",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3b806a4aaad0a7b9",
+  "lastOpenFiles": [
+    "tarekcustomerenglish2/Architecture/Architecture – Integration Map (MCP, JDS, AI).md",
+    "tarekcustomerenglish2/Architecture/Architecture – High-Level System Diagram copy.md",
+    "tarekcustomerenglish2/Architecture/Architecture – High-Level System Diagram.md",
+    "tarekcustomerenglish2/Architecture/Setup – Deployment.md",
+    "tarekcustomerenglish2/DevNotes/Setup – Deployment.md",
+    "tarekcustomerenglish2/Setup/Setup – Git Workflow copy.md",
+    "tarekcustomerenglish2/Setup/Setup – Git Workflow.md",
+    "tarekcustomerenglish2/Setup/Setup – Deployment copy.md",
+    "tarekcustomerenglish2/Setup/Setup – Deployment.md",
+    "tarekcustomerenglish2/Setup/Spec – API Endpoints.md",
+    "tarekcustomerenglish2/Specs/Spec – Vercel Deployment.md",
+    "tarekcustomerenglish2/Specs/Spec – JDS Workflow Integration copy.md",
+    "tarekcustomerenglish2/Specs/Spec – JDS Workflow Integration.md",
+    "tarekcustomerenglish2/Specs/Spec – MCP Server Integration.md",
+    "tarekcustomerenglish2/Specs/Spec – API Endpoints.md",
+    "tarekcustomerenglish2/Specs/Spec – Environment Variables.md",
+    "tarekcustomerenglish2/Specs/Spec – Routes & Pages.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure copy 5.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure copy 4.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure copy 3.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure copy 2.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure copy.md",
+    "tarekcustomerenglish2/Spec – Project Structure.md",
+    "tarekcustomerenglish2/Specs/Spec – Project Structure.md",
+    "tarekcustomerenglish2/Specs/Project – Demo Portal copy.md",
+    "tarekcustomerenglish2/Project – Demo Portal copy.md",
+    "tarekcustomerenglish2/DevNotes",
+    "tarekcustomerenglish2/untitled folder",
+    "tarekcustomerenglish2/Setup",
+    "tarekcustomerenglish2/Architecture",
+    "tarekcustomerenglish2/Specs",
+    "tarekcustomerenglish2/RAG",
+    "tarekcustomerenglish2/Prompts",
+    "tarekcustomerenglish2",
+    "JDS Entry Generator copy/Prompts",
+    "JDS Entry Generator copy/RAG"
+  ]
+}
