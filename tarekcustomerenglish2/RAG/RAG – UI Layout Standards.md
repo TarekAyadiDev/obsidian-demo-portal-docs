@@ -1,4 +1,4 @@
-RAG – UI Layout Standards.md`
+RAG – UI Layout Standards.md\`
 
 ```md
 # RAG – UI Layout Standards (Demo Portal)
@@ -105,3 +105,4 @@ When AI generates or edits layouts:
 - [ ] Cards follow same visual pattern.
 - [ ] Layout is readable on mobile and desktop.
 - [ ] No wild deviations from base style.
+```

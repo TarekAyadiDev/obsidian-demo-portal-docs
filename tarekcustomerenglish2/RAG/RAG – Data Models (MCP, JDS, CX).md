@@ -1,6 +1,6 @@
-RAG – Data Models (MCP, JDS, CX).md`
+RAG – Data Models (MCP, JDS, CX).md\`
 
-```md
+````md
 # RAG – Data Models (MCP, JDS, CX)
 
 ## 1. Purpose
@@ -86,3 +86,4 @@ You can use this to:
 	* 	IDs and dates follow consistent shapes.
 
 ---
+````

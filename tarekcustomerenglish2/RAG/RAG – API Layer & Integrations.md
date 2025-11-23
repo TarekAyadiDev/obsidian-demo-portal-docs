@@ -3,10 +3,11 @@
 ## 1. Purpose
 
 Define how the Demo Portal talks to:
+
 - internal APIs (Next.js API routes)
 - external services (MCP server, JDS, AI endpoints, etc.)
 
----
+______________________________________________________________________
 
 ## 2. API Design Principles
 
@@ -17,7 +18,7 @@ Define how the Demo Portal talks to:
   - validates input
   - returns typed JSON
 
----
+______________________________________________________________________
 
 ## 3. HTTP Conventions
 
@@ -94,3 +95,4 @@ return NextResponse.json(
 	* 	AI/JDS/MCP logic not duplicated across routes.
 
 ---
+```
