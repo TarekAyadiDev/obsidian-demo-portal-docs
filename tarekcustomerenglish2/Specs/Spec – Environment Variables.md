@@ -9,5 +9,6 @@ List all env vars needed for the Demo Portal:
 - Any tokens (document as “required”, never commit values)
 
 Explain where they are defined:
+
 - `.env.local`
 - Vercel project settings

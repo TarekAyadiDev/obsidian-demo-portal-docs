@@ -1,11 +1,13 @@
 Concrete, reusable examples for common use cases.
 
 Use these to:
+
 - Validate output
 - Copy/paste patterns
 - Create new customer layouts quickly
+
 1. Minimal Clean Layout
-One header widget
+   One header widget
 
 One tab
 
@@ -20,7 +22,7 @@ agentx-webex header
 Knowledge page
 
 2. Financial Services Layout
-Include:
+   Include:
 
 Header: webex, AI, outdial
 
@@ -35,21 +37,21 @@ Journey widget with full properties
 Wrapper usage
 
 3. AI Insights Layout
-Tabs: RT Transcript, AI Insights
+   Tabs: RT Transcript, AI Insights
 
 Insights tab contains an iframe pointing to AI dashboard
 
 Page: Unified AI Insights
 
 4. Retail Support Layout
-Tabs: Product Info, Order Status
+   Tabs: Product Info, Order Status
 
 Pages: Knowledge, Product Catalog
 
 Examples of 1×2 and 2×2 layouts
 
 5. Annotated Full Layout Example
-Provide one complete JSON with annotations:
+   Provide one complete JSON with annotations:
 
 What each block does
 
@@ -60,4 +62,3 @@ Icon rules
 Grid rules
 
 $STORE bindings
-

@@ -1,6 +1,7 @@
 1. Purpose
 
 This RAG defines how UI components in the Demo Portal should be:
+
 - named
 - structured
 - placed
@@ -8,7 +9,7 @@ This RAG defines how UI components in the Demo Portal should be:
 
 The goal is to keep the portal ****consistent****, easy to extend, and easy for AI to work with.
 
----
+______________________________________________________________________
 
 ## 2. Naming Conventions
 
@@ -20,11 +21,12 @@ The goal is to keep the portal ****consistent****, easy to extend, and easy for 
 - File = Component:
   - `DemoCard.tsx` exports `DemoCard`.
 
----
+______________________________________________________________________
 
 ## 3. Component Categories
 
 ### 3.1 Layout Components
+
 - Example: `PageShell`, `TwoColumnLayout`, `SectionWrapper`.
 - Responsibilities:
   - Overall layout
@@ -33,6 +35,7 @@ The goal is to keep the portal ****consistent****, easy to extend, and easy for 
 - Never contain business logic, only layout/composition.
 
 ### 3.2 Feature Components
+
 - Example: `JourneyTimeline`, `JdsEventList`, `McpStatusPanel`.
 - Responsibilities:
   - Present data from a specific feature or integration.
@@ -41,11 +44,12 @@ The goal is to keep the portal ****consistent****, easy to extend, and easy for 
   - `loading`/`error` flags.
 
 ### 3.3 UI Atoms
+
 - Example: `PrimaryButton`, `TagPill`, `StatusBadge`, `IconLabelRow`.
 - Small, reusable building blocks.
 - No feature-specific logic.
 
----
+______________________________________________________________________
 
 ## 4. Props & Types
 
@@ -107,3 +111,4 @@ When AI generates or edits components:
 	* 	Folder placement matches component category.
 
 ---
+```
